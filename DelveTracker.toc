@@ -1,0 +1,8 @@
+## Interface: 120000
+## Title: Delve Tracker
+## Notes: Auto recording Delve status for each characters, entering /dt to display delve information.
+## Author: Axl
+## Version: 1.0.0
+## SavedVariables: DelveTrackerDB
+
+DelveTracker.lua
